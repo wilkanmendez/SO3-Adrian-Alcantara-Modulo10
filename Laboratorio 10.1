@@ -1,0 +1,18 @@
+Instalacion de central telefonica Issabel (Asterisk)
+
+entral por ssh
+ssh root@<IP_de_tu_VM>
+
+Actualizar y descargar wget
+yum update -y
+yum install wget -y
+
+Descargar Issabel
+wget http://repo.issabel.org/issabel5-netinstall.sh
+bash issabel5-netinstall.sh
+
+Desactivar fail2ban
+sudo systemctl stop fail2ban
+
+Acceder al entorno web
+Desde tu navegador: http://<IP_de_tu_VM>
